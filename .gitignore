@@ -1,0 +1,7 @@
+config.py
+bot.db
+appointments.db
+expenses.db
+
+__pycache__/
+*.pyc
